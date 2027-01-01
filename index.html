@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c111b">
   <title>Anju Mathew | Full Stack Developer in Dubai, Laravel and PHP</title>
   <meta name="description" content="Anju Mathew is a full stack developer in Dubai with 6 years of experience in PHP, Laravel, MySQL, JavaScript and WordPress, building and supporting business websites and web applications.">
   <meta property="og:type" content="website">
@@ -11,8 +12,8 @@
   <meta property="og:url" content="https://anjusann.github.io/portfolio-website/">
   <meta property="og:image" content="https://anjusann.github.io/portfolio-website/assets/images/profile.jpg">
   <link rel="canonical" href="https://anjusann.github.io/portfolio-website/">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%2314213d'/><text x='32' y='43' text-anchor='middle' font-family='Arial' font-size='29' font-weight='700' fill='white'>AM</text></svg>">
-  <link rel="stylesheet" href="css/style.css?v=20">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%232f6fe0'/><text x='32' y='43' text-anchor='middle' font-family='Arial' font-size='29' font-weight='700' fill='white'>AM</text></svg>">
+  <link rel="stylesheet" href="css/style.css?v=30">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -22,12 +23,11 @@
       <a class="brand" href="#home">Anju Mathew</a>
       <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
       <nav id="menu" aria-label="Main">
-        <a href="#about">About</a>
         <a href="#services">Services</a>
         <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
         <a href="#skills">Skills</a>
-        <a class="nav-cta" href="#contact">Contact</a>
+        <a class="nav-cta" href="#contact">Contact me</a>
       </nav>
     </div>
   </header>
@@ -38,54 +38,43 @@
     <section class="hero" id="home">
       <div class="wrap hero-row">
         <div>
-          <h1>Full Stack Developer for websites and web applications</h1>
-          <p class="lead">I’m Anju Mathew, a PHP and Laravel developer in Dubai with 6 years of experience. I build, migrate and support business websites for companies across the UAE.</p>
+          <h1>Anju Mathew</h1>
+          <p class="role">Full Stack Developer in Dubai</p>
+          <p class="lead">I build web applications and business websites with PHP and Laravel, move older sites to modern platforms, and keep them fast, secure and online.</p>
+          <ul class="tags"><li>PHP</li><li>Laravel</li><li>MySQL</li><li>JavaScript</li><li>WordPress</li></ul>
           <div class="actions">
-            <a class="button" href="assets/resume/Anju_Mathew_Resume.pdf" download>Download CV</a>
-            <a class="button plain" href="#projects">View projects</a>
+            <a class="button" href="#projects">View my work</a>
+            <a class="button plain" href="assets/resume/Anju_Mathew_Resume.pdf" download>Download resume</a>
           </div>
         </div>
-        <div class="devices">
-          <div class="laptop">
-            <div class="screen"><img src="assets/case-study/blackice-desktop.webp" alt="BlackIce Rent a Car website on a laptop" width="1384" height="800"></div>
-            <div class="base"></div>
-          </div>
-          <div class="phone"><img src="assets/case-study/blackice-mobile.webp" alt="BlackIce Rent a Car fleet page on a phone" width="485" height="980"></div>
-        </div>
+        <div class="photo"><img src="assets/images/profile.jpg" alt="Portrait of Anju Mathew" width="853" height="1280"></div>
       </div>
     </section>
 
-    <!-- About -->
-    <section class="band" id="about">
-      <div class="wrap about-row">
-        <img class="portrait" src="assets/images/profile.jpg" alt="Portrait of Anju Mathew" width="853" height="1280">
-        <div>
-          <h2>About me</h2>
-          <p>I work at a digital marketing agency in Dubai, where I look after more than 10 client websites, from new builds to daily support. Before that I spent over five years as a software engineer on monitoring systems for infrastructure projects in Hong Kong and the UK.</p>
-          <p>I handle the full job: requirements with the client, design and development, hosting and launch, then maintenance. I use AI tools such as Claude and ChatGPT to work faster, and I review and test everything before it goes live.</p>
-          <dl class="facts">
-            <div><dd>6 years</dd><dt>Professional experience</dt></div>
-            <div><dd>10+</dd><dt>Client websites managed</dt></div>
-            <div><dd>49s to 9s</dd><dt>Best page-speed result</dt></div>
-          </dl>
-        </div>
-      </div>
+    <!-- Results -->
+    <section class="wrap" aria-label="Key results">
+      <dl class="facts">
+        <div><dd>6</dd><dt>Years of professional experience</dt></div>
+        <div><dd>10+</dd><dt>Client websites managed</dt></div>
+        <div><dd>165</dd><dt>Articles migrated to Laravel for Aurifer Tax</dt></div>
+        <div><dd>49s to 9s</dd><dt>Gallery page load time for Blossom Valley</dt></div>
+      </dl>
     </section>
 
     <!-- Services -->
-    <section class="band soft" id="services">
+    <section class="band" id="services">
       <div class="wrap">
         <h2>What I do</h2>
         <div class="services">
-          <div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11 9l-7 7 7 7M21 9l7 7-7 7M18 6l-4 20"/></svg><h3>Laravel development</h3><p>Web applications, admin panels and REST APIs built on Laravel and MySQL.</p></div><div><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="2"/><path d="M3 11h26M8 17h9M8 21h6"/></svg><h3>Business websites</h3><p>Responsive company websites and campaign landing pages in PHP and WordPress.</p></div><div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 11h20l-5-5M28 21H8l5 5"/></svg><h3>Website migration</h3><p>WordPress sites moved to Laravel or PHP, keeping the design, URLs and SEO.</p></div><div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 26h24M7 21l6-7 5 4 8-11M20 7h6v6"/></svg><h3>Speed and SEO</h3><p>Faster pages, technical SEO fixes, and tracking with Google Analytics and Meta Pixel.</p></div><div><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="5" width="24" height="9" rx="2"/><rect x="4" y="18" width="24" height="9" rx="2"/><path d="M9 9.500h1M9 22.500h1M15 9.500h8M15 22.500h8"/></svg><h3>Hosting and email</h3><p>Domains, DNS, SSL, business email and server moves across major hosts.</p></div><div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3l11 4v8c0 7-5 12-11 14C10 27 5 22 5 15V7zM11 16l4 4 7-8"/></svg><h3>Support and security</h3><p>Live issue fixing, malware clean-up, security fixes and ongoing maintenance.</p></div>
+          <div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11 9l-7 7 7 7M21 9l7 7-7 7M18 6l-4 20"/></svg><div><h3>Laravel development</h3><p>Web applications, admin panels and REST APIs built on Laravel and MySQL.</p></div></div><div><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="2"/><path d="M3 11h26M8 17h9M8 21h6"/></svg><div><h3>Business websites</h3><p>Responsive company websites and campaign landing pages in PHP and WordPress.</p></div></div><div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 11h20l-5-5M28 21H8l5 5"/></svg><div><h3>Website migration</h3><p>WordPress sites moved to Laravel or PHP, keeping the design, URLs and SEO.</p></div></div><div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 26h24M7 21l6-7 5 4 8-11M20 7h6v6"/></svg><div><h3>Speed and SEO</h3><p>Faster pages, technical SEO fixes, and tracking with Google Analytics and Meta Pixel.</p></div></div><div><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="5" width="24" height="9" rx="2"/><rect x="4" y="18" width="24" height="9" rx="2"/><path d="M9 9.500h1M9 22.500h1M15 9.500h8M15 22.500h8"/></svg><div><h3>Hosting and email</h3><p>Domains, DNS, SSL, business email and server moves across major hosts.</p></div></div><div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3l11 4v8c0 7-5 12-11 14C10 27 5 22 5 15V7zM11 16l4 4 7-8"/></svg><div><h3>Support and security</h3><p>Live issue fixing, malware clean-up, security fixes and ongoing maintenance.</p></div></div>
         </div>
       </div>
     </section>
 
     <!-- Projects -->
-    <section class="band" id="projects">
+    <section class="band raised" id="projects">
       <div class="wrap">
-        <h2>Projects</h2>
+        <h2>Featured projects</h2>
         <div class="projects">
           <article class="card wide">
             <img src="assets/case-study/blackice.webp" alt="BlackIce Rent a Car website" width="1400" height="638" loading="lazy">
@@ -111,7 +100,7 @@
             <img src="assets/case-study/bikanervala-winter.webp" alt="Bikanervala UAE website" width="1400" height="638" loading="lazy">
             <div class="card-text">
               <h3>Bikanervala UAE</h3>
-              <p class="muted">Restaurant chain, 2026 campaigns</p>
+              <p class="muted">Restaurant chain, Diwali and Winter 2026/27</p>
               <p class="desc">Diwali and Winter campaign pages for 25 outlets, with orders sent to Google Sheets.</p>
               <ul class="tags"><li>PHP</li><li>JavaScript</li><li>SMTP</li></ul>
               <p class="visit note">Seasonal campaign</p>
@@ -172,52 +161,61 @@
     </section>
 
     <!-- Experience -->
-    <section class="band soft" id="experience">
-      <div class="wrap exp-row">
-        <div>
-          <h2>Experience</h2>
-          <article class="job">
-            <p class="when">June 2026 to present</p>
-            <h3>Web Developer</h3>
-            <p class="muted">Volga Tigris Digital Marketing Agency, Dubai</p>
-            <ul class="dots"><li>Develop and maintain 10+ client websites in Laravel, PHP, WordPress and Botble CMS.</li><li>Build new websites, admin panels and landing pages for Google and Meta campaigns.</li><li>Manage hosting, DNS, SSL, business email and website security.</li><li>Work directly with clients and mentor team members.</li></ul>
+    <section class="band" id="experience">
+      <div class="wrap">
+        <h2>Professional experience</h2>
+        <div class="jobs">
+          <article class="job now">
+            <div class="job-head"><div><h3>Web Developer</h3><p class="muted">Volga Tigris Digital Marketing Agency, Dubai</p></div><p class="when">June 2026 to present</p></div>
+            <ul class="dots"><li>Develop and maintain 10+ client websites, from new builds to daily support.</li><li>Build admin panels and landing pages for Google and Meta campaigns.</li><li>Migrate WordPress websites to Laravel and PHP while keeping their design, URLs and SEO.</li><li>Manage hosting, DNS, SSL, business email and website security.</li><li>Work directly with clients and mentor team members.</li></ul>
+            <ul class="tags"><li>Laravel</li><li>PHP</li><li>WordPress</li><li>Botble CMS</li><li>MySQL</li></ul>
           </article>
           <article class="job">
-            <p class="when">July 2021 to January 2025</p>
-            <h3>Software Engineer</h3>
-            <p class="muted">Maxwell Geosystems India, Kochi</p>
+            <div class="job-head"><div><h3>Software Engineer</h3><p class="muted">Maxwell Geosystems India, Kochi</p></div><p class="when">July 2021 to January 2025</p></div>
             <ul class="dots"><li>Built real-time dashboards and reports for infrastructure projects, including Lantau in Hong Kong and High Speed 2 in the UK.</li><li>Improved page load times by up to 40%.</li><li>Resolved production issues, reviewed code and mentored junior developers.</li></ul>
+            <ul class="tags"><li>Laravel</li><li>PHP</li><li>MySQL</li><li>JavaScript</li></ul>
           </article>
           <article class="job">
-            <p class="when">July 2019 to June 2021</p>
-            <h3>Junior PHP Programmer</h3>
-            <p class="muted">Maxwell Geosystems India, Kochi</p>
+            <div class="job-head"><div><h3>Junior PHP Programmer</h3><p class="muted">Maxwell Geosystems India, Kochi</p></div><p class="when">July 2019 to June 2021</p></div>
             <ul class="dots"><li>Developed and tested PHP web applications, and fixed issues reported by clients.</li></ul>
+            <ul class="tags"><li>PHP</li><li>MySQL</li></ul>
           </article>
         </div>
-        <aside>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="band raised" id="skills">
+      <div class="wrap">
+        <h2>Technical skills</h2>
+        <div class="skills">
+          <div><h3><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11 9l-7 7 7 7M21 9l7 7-7 7M18 6l-4 20"/></svg>Backend</h3><ul class="tags"><li>PHP</li><li>Laravel 12</li><li>OOP</li><li>MVC</li><li>Eloquent</li><li>Blade</li><li>REST APIs</li><li>Queues</li></ul></div><div><h3><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="2"/><path d="M3 11h26M8 17h9M8 21h6"/></svg>Frontend</h3><ul class="tags"><li>JavaScript</li><li>jQuery</li><li>AJAX</li><li>HTML5</li><li>CSS3</li><li>Responsive design</li></ul></div><div><h3><svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="7" rx="11" ry="4"/><path d="M5 7v18c0 2.200 5 4 11 4s11-1.800 11-4V7M5 16c0 2.200 5 4 11 4s11-1.800 11-4"/></svg>Database</h3><ul class="tags"><li>MySQL</li><li>Schema design</li><li>Query optimization</li><li>Indexing</li></ul></div><div><h3><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 9l12-6 12 6-12 6zM4 16l12 6 12-6M4 23l12 6 12-6"/></svg>CMS and e-commerce</h3><ul class="tags"><li>WordPress</li><li>Elementor</li><li>WooCommerce</li><li>Botble CMS</li></ul></div><div><h3><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 26h24M7 21l6-7 5 4 8-11M20 7h6v6"/></svg>SEO and analytics</h3><ul class="tags"><li>Technical SEO</li><li>Google Analytics 4</li><li>Google Tag</li><li>Meta Pixel</li></ul></div><div><h3><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="5" width="24" height="9" rx="2"/><rect x="4" y="18" width="24" height="9" rx="2"/><path d="M9 9.500h1M9 22.500h1M15 9.500h8M15 22.500h8"/></svg>Hosting and deployment</h3><ul class="tags"><li>Git</li><li>GitHub</li><li>Docker</li><li>cPanel</li><li>Hostinger</li><li>GoDaddy</li><li>DNS</li><li>SSL</li></ul></div>
+        </div>
+        <div class="ai">
+          <h3>AI-assisted workflow</h3>
+          <p>I use Claude, ChatGPT and GitHub Copilot to speed up coding, debugging and documentation. I review and test every change myself before it goes live.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="band" id="education">
+      <div class="wrap study">
+        <div>
           <h2>Education</h2>
           <h3>Dual Degree Master of Computer Applications</h3>
           <p class="muted">Amal Jyothi College of Engineering, MG University, Kerala</p>
           <p class="muted">2014 to 2019</p>
-          <h2 class="gap">Certifications</h2>
+        </div>
+        <div>
+          <h2>Certifications</h2>
           <h3>1 Million Prompters</h3>
           <p class="muted">Dubai Future Foundation and Dubai Centre for Artificial Intelligence</p>
           <h3>Agile Software Development</h3>
           <p class="muted">LinkedIn Learning</p>
           <h3>DevOps Professional Certificate (Foundational)</h3>
           <p class="muted">PagerDuty and LinkedIn</p>
-        </aside>
-      </div>
-    </section>
-
-    <!-- Skills -->
-    <section class="band" id="skills">
-      <div class="wrap">
-        <h2>Technical skills</h2>
-        <dl class="skills">
-          <div><dt>Backend</dt><dd>PHP, Laravel 12, OOP, MVC, Eloquent, Blade, REST APIs, Queues</dd></div><div><dt>Frontend</dt><dd>JavaScript, jQuery, AJAX, HTML5, CSS3, Responsive design</dd></div><div><dt>Database</dt><dd>MySQL, Schema design, Query optimization, Indexing</dd></div><div><dt>CMS and e-commerce</dt><dd>WordPress, Elementor, WooCommerce, Botble CMS</dd></div><div><dt>AI tools</dt><dd>Claude, ChatGPT, GitHub Copilot, Gemini API, Prompt engineering</dd></div><div><dt>SEO and analytics</dt><dd>Technical SEO, Google Analytics 4, Google Tag, Meta Pixel</dd></div><div><dt>Hosting and tools</dt><dd>Git, GitHub, Docker, cPanel, Hostinger, GoDaddy, DNS, SSL</dd></div>
-        </dl>
+        </div>
       </div>
     </section>
 
@@ -225,20 +223,19 @@
 
   <!-- Contact -->
   <footer class="contact" id="contact">
-    <div class="wrap contact-row">
-      <div>
-        <h2>Get in touch</h2>
-        <p>For website projects or professional enquiries, please send me an email or connect on LinkedIn.</p>
+    <div class="wrap">
+      <h2>Let’s work together</h2>
+      <p>For website projects or professional enquiries, email me or connect on LinkedIn.</p>
+      <a class="mail" href="mailto:anjusannalex@gmail.com">anjusannalex@gmail.com</a>
+      <div class="actions">
+        <a class="button plain" href="https://linkedin.com/in/anju-m0511" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="button plain" href="https://github.com/anjusann" target="_blank" rel="noopener">GitHub</a>
+        <a class="button plain" href="assets/resume/Anju_Mathew_Resume.pdf" download>Download resume</a>
       </div>
-      <dl>
-        <div><dt>Email</dt><dd><a href="mailto:anjusannalex@gmail.com">anjusannalex@gmail.com</a></dd></div>
-        <div><dt>LinkedIn</dt><dd><a href="https://linkedin.com/in/anju-m0511" target="_blank" rel="noopener">linkedin.com/in/anju-m0511</a></dd></div>
-        <div><dt>Location</dt><dd>Dubai, United Arab Emirates</dd></div>
-      </dl>
+      <p class="copy">© 2027 Anju Mathew, Dubai, United Arab Emirates</p>
     </div>
-    <div class="wrap copy"><p>© 2027 Anju Mathew</p><a href="assets/resume/Anju_Mathew_Resume.pdf" download>Download CV</a></div>
   </footer>
 
-  <script src="js/script.js?v=20"></script>
+  <script src="js/script.js?v=30"></script>
 </body>
 </html>
