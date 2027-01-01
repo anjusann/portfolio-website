@@ -179,6 +179,7 @@
     const snippets = [
       `Route::get('/dashboard', [DashboardController::class, 'index']);`,
       `class ClientSite extends Model {\n    protected $fillable = ['name', 'domain'];\n}`,
+      `$score = $this->gemini->analyze($resume->extracted_text);`,
       `@foreach ($publications as $post)\n    <x-publication-card :post="$post" />\n@endforeach`,
       `php artisan migrate --force\n> Migrating: create_clients_table\n> Migrated:  create_clients_table`,
     ];

@@ -665,3 +665,17 @@ a.contact-block:hover{ color: var(--accent); transform: translateY(-3px); }
   .reveal{ opacity:1; transform:none; }
   .marquee-track{ animation: none; }
 }
+
+/* ===================== AI SECTION + MORE WORK (Jan 2027) ===================== */
+.ai-cols{ margin-top: clamp(28px,4vw,48px); }
+.ai-note{ margin: 12px 0 18px; color: var(--text-l); font-size: 16px; }
+.more-work{ max-width:1400px; margin:0 auto; padding: clamp(40px,6vw,72px) var(--gutter); border-top:1px solid var(--border-p); }
+.more-title{ font-family: var(--font-display); font-weight:600; font-size: clamp(24px,2.6vw,34px); color: var(--text-p); margin-bottom: 28px; }
+.more-grid{ display:grid; grid-template-columns: repeat(3,1fr); gap: clamp(24px,3vw,40px); }
+.more-card{ display:flex; flex-direction:column; align-items:flex-start; }
+.more-card img{ width:100%; height:auto; aspect-ratio: 1400/638; object-fit:cover; object-position: top; border:1px solid var(--border-p-strong); border-radius:6px; margin-bottom:18px; }
+.more-card h4{ font-family: var(--font-display); font-weight:600; font-size:22px; color: var(--text-p); margin-bottom:8px; }
+.more-desc{ color: var(--text-p-mut); font-size:15.5px; margin-bottom:16px; }
+.more-card .project-link{ margin-top:auto; }
+@media (max-width: 360px){ .project-name, .performance-headline, .contact-headline, .hero-headline, .section-title, .role-company{ overflow-wrap:anywhere; } .nav-status{ display:none; } }
+@media (max-width: 900px){ .more-grid{ grid-template-columns: 1fr; } }
