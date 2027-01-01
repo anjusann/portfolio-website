@@ -15,27 +15,6 @@ document.addEventListener("keydown", (event) => {
   if (event.key === "Escape" && menu.classList.contains("open")) { setMenu(false); menuButton.focus(); }
 });
 
-// Project filter
-const filters = [...document.querySelectorAll("[data-filter]")];
-const projects = [...document.querySelectorAll(".project")];
-const grid = document.querySelector(".projects");
-
-function applyFilter(name) {
-  let count = 0;
-  projects.forEach((project) => {
-    const show = name === "all" || project.dataset.tags.split(" ").includes(name);
-    project.hidden = !show;
-    if (show) count += 1;
-  });
-  grid.classList.toggle("filtered", name !== "all");
-  filters.forEach((button) => button.setAttribute("aria-pressed", String(button.dataset.filter === name)));
-  document.getElementById("filter-status").textContent = `${count} projects shown`;
-}
-filters.forEach((button) => button.addEventListener("click", () => applyFilter(button.dataset.filter)));
-
-// A link to a project must work even if a filter has hidden it
-document.querySelectorAll(".shelf a").forEach((link) => link.addEventListener("click", () => applyFilter("all")));
-
 // Highlight the section being read
 const links = [...menu.querySelectorAll("a")];
 const sections = links.map((link) => document.querySelector(link.getAttribute("href")));
